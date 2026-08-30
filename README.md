@@ -2,6 +2,7 @@
 - 🧑🏽‍🎓 3rd Year B Advanced Computing (Computational Data Science & Software Development) @ The University of Sydney
 - 🤖 Passionate about utilizing AI and Data Science to solve real-world problems
 - 🥇 Winner – **FUNdamentals Beginner's Programming Competition**, Sydney Computing Society
+- 🥇 Winner – **Best UI/UX Award**, SYNCS Hack 2026
 
 ---
 
