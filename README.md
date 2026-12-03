@@ -25,7 +25,7 @@ I build full-stack products, data pipelines, and AI-assisted tools.
  
 | Project | What it is | Built with |
 | --- | --- | --- |
-| 🅿️ **[ParkHub](https://taskin-saadman.github.io/projects/parkhub/)** | Two-sided marketplace prototype for finding and booking privately owned parking spaces. **🏆 Best UI/UX Award, SYNCS Hack 2026** | React, FastAPI, PostgreSQL |
+| 🚗: **[ParkHub](https://taskin-saadman.github.io/projects/parkhub/)** | Two-sided marketplace prototype for finding and booking privately owned parking spaces. **🏆 Best UI/UX Award, SYNCS Hack 2026** | React, FastAPI, PostgreSQL |
 | ⚖️ **[Legal Research Assistant](https://taskin-saadman.github.io/projects/legal-research-assistant/)** | Retrieval-grounded tool that links natural-language questions to supporting NSW legal material. Capstone project with client Vecton AI | Python, Streamlit, Ollama |
 | 🗺️ **[Inner West POI Analysis](https://github.com/taskin-saadman/inner-west-poi-analysis)** | Spatial data pipeline from the NSW Government API into PostgreSQL, with SQL analysis and an interactive density map of 21 Inner West suburbs | Python, SQLAlchemy, PostgreSQL, GeoPandas, Folium |
 | 📊 **[DATA Psychics](https://github.com/taskin-saadman/Data-Psychics-Project)** | R Shiny app exploring links between student lifestyle factors and academic performance. **🏆 Project Excellence Award** | R, Shiny, tidyverse, plotly |
